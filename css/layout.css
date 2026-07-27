@@ -9,9 +9,27 @@
   position: sticky;
   top: 0;
   z-index: 1000;
+
   background-color: rgba(255, 255, 255, 0.96);
   border-bottom: 1px solid var(--border-light);
   backdrop-filter: blur(12px);
+
+  transform: translateY(0);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+/* Applied by JavaScript while scrolling down */
+.site-header.header-hidden {
+  transform: translateY(-100%);
+}
+
+/* Optional shadow after scrolling */
+.site-header.header-scrolled {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
 .header-container {

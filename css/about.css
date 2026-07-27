@@ -353,3 +353,101 @@
   border-color: rgba(255, 255, 255, 0.55);
   color: var(--text-white);
 }
+
+/* KIOSKS page image */
+.kiosk-product-image {
+    min-height: 520px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f7f6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.kiosk-product-image img {
+    width: 100%;
+    max-width: 360px;
+    height: 500px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    border-radius: 12px;
+}
+
+.kiosk-benefits-container {
+    grid-template-columns: 1fr;
+}
+
+.kiosk-benefits-container .about-why-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .kiosk-product-image {
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .kiosk-product-image img {
+        max-width: 300px;
+        height: auto;
+        max-height: 450px;
+    }
+}
+.kiosk-product-image video{
+    width:90%;
+    height:auto;
+    max-height:470px;
+    object-fit:contain;
+    display:block;
+    margin:auto;
+    border-radius:12px;
+    background:#fffdfd;
+}
+
+.software-showcase{
+    width:100%;
+    max-width:420px;
+    margin:auto;
+    padding:40px 30px;
+    background:#fff;
+    border:1px solid #e8e8e8;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+.software-icon{
+    font-size:60px;
+    margin-bottom:18px;
+}
+
+.software-showcase h3{
+    font-size:30px;
+    margin-bottom:8px;
+    color:#2bb24c;
+}
+
+.software-showcase p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.software-showcase ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.software-showcase li{
+    padding:12px 0;
+    border-bottom:1px solid #ececec;
+    font-weight:500;
+}
+
+.software-showcase li:last-child{
+    border-bottom:none;
+}

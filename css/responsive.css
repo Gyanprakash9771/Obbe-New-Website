@@ -296,6 +296,30 @@
     grid-template-columns: 1fr;
   }
 
+  /* About page */
+
+.mission-grid,
+.values-grid,
+.about-highlight-grid {
+  grid-template-columns: 1fr;
+}
+
+.kiosk-product-image {
+  min-height: auto;
+  padding: 18px;
+}
+
+.kiosk-product-image video {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  background-color: #000;
+}
+
   /* Services page */
 
   .services-intro-grid,
