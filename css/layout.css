@@ -135,7 +135,7 @@
 }
 
 .footer-main {
-  padding: 70px 0 55px;
+  padding: 40px 0 55px;
   display: grid;
   grid-template-columns: 1.7fr repeat(3, 1fr);
   align-items: start;
