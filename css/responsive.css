@@ -274,10 +274,41 @@
     flex-wrap: wrap;
   }
 
-  .footer-main {
-    grid-template-columns: 1fr;
-    gap: 38px;
-  }
+.footer-main {
+  grid-template-columns: 1fr;
+  padding: 28px 0 22px;
+  gap: 22px;
+}
+
+.footer-logo-link {
+  margin-bottom: 10px;
+}
+
+.footer-column {
+  gap: 8px;
+}
+
+.footer-column h3 {
+  margin-bottom: 4px;
+}
+
+.footer-brand p {
+  line-height: 1.55;
+}
+
+.footer-bottom {
+  padding: 10px 0;
+}
+
+.footer-bottom-container {
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+
+.footer-legal {
+  gap: 14px;
+}
 
   .footer-brand {
     max-width: 100%;
