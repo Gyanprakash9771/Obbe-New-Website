@@ -103,6 +103,11 @@
   line-height: 1.6;
 }
 
+.contact-detail-card a {
+  display: block;
+  margin-top: 4px;
+}
+
 /* Contact Form */
 
 .contact-form-wrapper {
